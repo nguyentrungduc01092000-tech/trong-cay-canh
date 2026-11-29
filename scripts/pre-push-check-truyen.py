@@ -94,6 +94,12 @@ Kiem (moi muc DAT moi cho phep day; 1 muc TRUOT = CHAN day):
      + twitter:card) + anh og ton tai trong _site, la JPEG dung 1200x630,
      <= 300 KB; trang chu co og co ban (website + anh mac dinh dung 1200x630);
      anh mac dinh moi ngon ngu ton tai dung 1200x630, <= 300 KB.
+ 16. GoatCounter (Ruler 22:35 29/11): moi HTML dung base.njk co dung 1 dong
+     script GoatCounter (data-goatcounter="https://<sunbow|plasma>.goatcounter.com/count"
+     async src="https://gc.zgo.at/count.js", dung domain theo ngon ngu);
+     admin + trang chuyen huong = 0; may chu ngoai duy nhat (ngoai AdSense)
+     la gc.zgo.at — moi <script src="http..."> tuyet doi tren trang cong khai
+     chi duoc tro toi pagead2.googlesyndication.com hoac gc.zgo.at.
 
 Exit 0 = DAT het (cho phep day). Exit 1 = co muc truot (CHAN day).
 """
@@ -938,6 +944,41 @@ def main():
         n_story = len(built.get("de", [])) + len(built.get("pl", []))
         print(f"15. The chia se OG: DAT ({n_story} trang truyen co og article + anh 1200x630; "
               "trang chu co og co ban)")
+
+    # ---------- 16. GoatCounter (Ruler 22:35 29/11) ----------
+    # Moi HTML dung base.njk co dung 1 dong GoatCounter (script
+    # data-goatcounter="https://<sunbow|plasma>.goatcounter.com/count" async
+    # src="https://gc.zgo.at/count.js", dung domain theo ngon ngu — giong muc 4:
+    # /de/* + /dashboard/ -> sunbow; /pl/* -> plasma); admin + trang chuyen
+    # huong = 0. May chu ngoai duy nhat (ngoai AdSense) la gc.zgo.at: moi
+    # <script src="http..."> tuyet doi tren trang cong khai chi duoc tro toi
+    # pagead2.googlesyndication.com hoac gc.zgo.at (admin/index.html tai
+    # Sveltia tu cdn.jsdelivr.net — ngoai pham vi muc nay).
+    gc_bad = []
+    host_bad = []
+    for h in htmls:
+        rel = str(h.relative_to(out))
+        t = h.read_text(encoding="utf-8", errors="ignore")
+        n_gc = t.count("gc.zgo.at/count.js")
+        if rel in html_no_code:
+            if n_gc != 0:
+                gc_bad.append(f"{rel}: {n_gc} dong GoatCounter (can 0)")
+            continue
+        gc_host = "plasma.goatcounter.com" if rel.startswith("pl/") else "sunbow.goatcounter.com"
+        want_line = (f'data-goatcounter="https://{gc_host}/count" async '
+                     f'src="https://gc.zgo.at/count.js"')
+        n_line = t.count(want_line)
+        if n_gc != 1 or n_line != 1:
+            gc_bad.append(f"{rel}: gc.zgo.at/count.js x{n_gc}, dong dung x{n_line} (can 1)")
+        for m in re.finditer(r'<script[^>]+src=["\'](https?://[^"\']+)["\']', t, flags=re.I):
+            host = re.match(r"https?://([^/]+)", m.group(1)).group(1)
+            if host not in ("pagead2.googlesyndication.com", "gc.zgo.at"):
+                host_bad.append(f"{rel}: script may chu ngoai {m.group(1)}")
+                break
+    if gc_bad or host_bad:
+        fail(f"GoatCounter: trang sai so dong: {gc_bad}; script may chu ngoai khac: {host_bad}")
+    else:
+        print("16. GoatCounter: DAT (moi HTML dung base.njk dung 1 dong, dung domain; admin + chuyen huong 0; chi gc.zgo.at la may chu ngoai moi)")
 
     print("KET LUAN:", "DAT - CHO PHEP DAY" if ok else "TRUOT - CHAN DAY")
     sys.exit(0 if ok else 1)
