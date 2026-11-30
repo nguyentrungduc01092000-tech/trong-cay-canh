@@ -94,6 +94,13 @@ collections:
     fields:
       - { name: title, label: "Tiêu đề", widget: string, required: true, hint: "Tiêu đề móc 12–20 từ, ngôi thứ nhất." }
       - { name: slug, label: "Slug (đường dẫn)", widget: string, required: true, pattern: ['^[a-z0-9-]+$', "Chỉ chữ thường, số và dấu gạch ngang."] }
+      # (Truyen nhieu phan, Ruler 12:32 30/11) 1 truyen = N file .md (moi file
+      # 1 phan). De trong ca 3 = truyen 1 phan nhu cu. Co gia tri: series =
+      # slug truyen (giong nhau moi phan), part = so phan (1..N),
+      # parts_total = tong so phan (N). URL phan 2..N tu sinh /part/N/.
+      - { name: series, label: "Series (slug truyện nhiều phần)", widget: string, required: false, hint: "Để trống = truyện 1 phần. Truyện nhiều phần: ghi slug truyện, giống nhau ở mọi phần." }
+      - { name: part, label: "Phần số (1..N)", widget: number, required: false, hint: "Để trống = truyện 1 phần. Phần 1 giữ URL truyện, phần 2..N ở /part/N/." }
+      - { name: parts_total, label: "Tổng số phần (N)", widget: number, required: false, hint: "Để trống = truyện 1 phần. Ghi giống nhau ở mọi phần (vd 6)." }
       - { name: description, label: "Mô tả ngắn (teaser 1–2 câu)", widget: text, required: true }
       - { name: body, label: "Nội dung truyện", widget: markdown, required: true, hint: "Chuẩn 900–1.200 từ, ngôi thứ nhất, kết trọn vẹn." }
       - { name: cover, label: "Ảnh bìa", widget: image, required: true }
@@ -159,6 +166,14 @@ collections:
     fields:
       - { name: title, label: "Tytuł", widget: string, required: true, hint: "Tytuł 12–20 słów, pierwsza osoba." }
       - { name: slug, label: "Slug (adres)", widget: string, required: true, pattern: ['^[a-z0-9-]+$', "Tylko małe litery, cyfry i myślniki."] }
+      # (Opowieści wieloczęściowe, Ruler 12:32 30/11) 1 opowieść = N plików .md
+      # (każdy plik to 1 część). Puste = opowieść jednoczęściowa jak dotąd.
+      # Z wartościami: series = slug opowieści (taki sam we wszystkich
+      # częściach), part = numer części (1..N), parts_total = liczba części (N).
+      # Adresy części 2..N powstają automatycznie jako /part/N/.
+      - { name: series, label: "Seria (slug opowieści wieloczęściowej)", widget: string, required: false, hint: "Puste = opowieść jednoczęściowa. Opowieść wieloczęściowa: wpisz slug opowieści, taki sam we wszystkich częściach." }
+      - { name: part, label: "Numer części (1..N)", widget: number, required: false, hint: "Puste = opowieść jednoczęściowa. Część 1 zachowuje adres opowieści, części 2..N są pod /part/N/." }
+      - { name: parts_total, label: "Liczba części (N)", widget: number, required: false, hint: "Puste = opowieść jednoczęściowa. Wpisz tak samo we wszystkich częściach (np. 6)." }
       - { name: description, label: "Krótki opis (1–2 zdania)", widget: text, required: true }
       - { name: body, label: "Treść opowieści", widget: markdown, required: true, hint: "900–1200 słów, pierwsza osoba, zakończenie pełne." }
       - { name: cover, label: "Obraz okładki", widget: image, required: true }
