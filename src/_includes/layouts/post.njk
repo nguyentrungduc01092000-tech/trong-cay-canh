@@ -8,7 +8,7 @@ layout: layouts/base.njk
       {% if category %} · {{ category_label }}: <a href="{{ category | categoryUrl(lang) }}">{{ category }}</a>{% endif %}
       · {{ author_label }}: {{ author }}
     </p>
-    <h1>{{ title }}</h1>
+    <h1>{{ title }}{% if partLabel %} · {{ partLabel }}{% endif %}</h1>
     {% if cover %}
     <figure class="cover">
       {% image cover, title %}
@@ -25,6 +25,30 @@ layout: layouts/base.njk
     {% endfor %}
   </div>
   {% endif %}
+  {#- Truyen nhieu phan (Ruler 12:32 30/11): nut phan truoc/tiep + danh sach
+     cac phan. Chi hien khi bai co truong part. Phan 1 khong co nut truoc,
+     phan cuoi khong co nut tiep; phan 2 tro ve URL truyen (/lang/slug/).
+     Phan hien tai trong danh sach to dam (strong + aria-current).
+     Dung {%- -%} de khi bai thuong (khong co part) khong them 1 ky tu nao
+     vao HTML — trang cu phai byte-identical. -#}
+  {%- if part and series -%}
+  {%- set _coll = collections.posts_de if lang == 'de' else collections.posts_pl -%}
+  {%- set _parts = _coll | seriesParts(series) -%}
+  {%- set _prev = _parts | partSibling(part, -1) -%}
+  {%- set _next = _parts | partSibling(part, 1) -%}
+  <nav class="part-nav" aria-label="{{ 'Vorheriger und nächster Teil' if lang == 'de' else 'Poprzednia i następna część' }}">
+    {% if _prev %}<a class="part-prev" href="{{ _prev.url }}">← {{ 'Vorheriger Teil' if lang == 'de' else 'Poprzednia część' }}</a>{% endif %}
+    {% if _next %}<a class="part-next" href="{{ _next.url }}">{{ 'Nächster Teil' if lang == 'de' else 'Następna część' }} →</a>{% endif %}
+  </nav>
+  <nav class="part-list" aria-label="{{ 'Alle Teile' if lang == 'de' else 'Wszystkie części' }}">
+    <h2>{{ 'Alle Teile' if lang == 'de' else 'Wszystkie części' }}</h2>
+    <ol>
+    {% for p in _parts %}
+      <li>{% if p.data.part == part %}<strong aria-current="page">{{ 'Teil' if lang == 'de' else 'Część' }} {{ p.data.part }}</strong>{% else %}<a href="{{ p.url }}">{{ 'Teil' if lang == 'de' else 'Część' }} {{ p.data.part }}</a>{% endif %}</li>
+    {% endfor %}
+    </ol>
+  </nav>
+  {%- endif %}
   <footer class="post-footer">
     <p><a href="/{{ lang }}/">← {{ home_title }}</a></p>
   </footer>

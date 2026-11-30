@@ -8,11 +8,33 @@
 // khong co publishAt) -> permalink: false (khong ghi file HTML) +
 // eleventyExcludeFromCollections (khong vao collections.all -> khong vao
 // sitemap/search.json). Bai tu len o lan rebuild dinh ky sau gio hen.
+//
+// (Truyen nhieu phan, Ruler 12:32 30/11) 1 truyen = N file .md (moi file 1
+// phan, chung slug/series). Phan 1 giu URL cu /pl/<slug>/; phan 2..N o
+// /pl/<slug>/part/<n>/. partLabel = "Część X/N" hien cung tieu de (H1,
+// <title>, og:title). Bai thuong (khong co truong part) giu nguyen nhu cu.
 const { isLive } = require("../../../scripts/publish-time");
+
+function partNumber(data) {
+  const n = Number(data.part);
+  return Number.isFinite(n) ? n : null;
+}
 
 module.exports = {
   eleventyComputed: {
-    permalink: (data) => (isLive(data) ? `/pl/${data.slug || data.page.fileSlug}/` : false),
+    permalink: (data) => {
+      if (!isLive(data)) return false;
+      const slug = data.slug || data.page.fileSlug;
+      const n = partNumber(data);
+      if (n !== null && n > 1) return `/pl/${slug}/part/${n}/`;
+      return `/pl/${slug}/`;
+    },
     eleventyExcludeFromCollections: (data) => !isLive(data),
+    partLabel: (data) => {
+      const n = partNumber(data);
+      const total = Number(data.parts_total);
+      if (n === null || !Number.isFinite(total)) return null;
+      return `Część ${n}/${total}`;
+    },
   },
 };

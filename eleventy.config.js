@@ -117,13 +117,41 @@ module.exports = function (eleventyConfig) {
     if (!found) return "";
     return `/${lang}/${lang === "de" ? "kategorie" : "kategoria"}/${found.key}/`;
   });
+  // --- Truyen nhieu phan (Ruler 12:32 30/11): 1 truyen = N file .md (moi
+  // file 1 phan, chung slug/series). Chi phan 1 dai dien cho truyen trong
+  // danh sach (trang chu, chuyen muc, search.json); phan 2..N chi co o URL
+  // rieng /<lang>/<slug>/part/<n>/ + sitemap. Bai khong co truong part la
+  // truyen 1 phan nhu cu.
+  function isFirstPart(p) {
+    if (!p || !p.data) return true;
+    const n = p.data.part;
+    return n == null || n === "" || Number(n) === 1;
+  }
+  eleventyConfig.addFilter("firstParts", (posts) => {
+    if (!posts) return [];
+    return posts.filter(isFirstPart);
+  });
+  // Cac phan cua 1 series (cung data.series), sap theo so phan tang dan.
+  eleventyConfig.addFilter("seriesParts", (posts, series) => {
+    if (!posts || !series) return [];
+    return posts
+      .filter((p) => p.data && p.data.series === series)
+      .sort((a, b) => (Number(a.data.part) || 0) - (Number(b.data.part) || 0));
+  });
+  // Phan ke cua 1 phan: delta -1 = phan truoc, +1 = phan tiep (null neu khong co).
+  eleventyConfig.addFilter("partSibling", (parts, part, delta) => {
+    if (!parts) return null;
+    const n = Number(part) + Number(delta);
+    return parts.find((p) => p.data && Number(p.data.part) === n) || null;
+  });
+
   eleventyConfig.addFilter("postsInCategory", (posts, name) => {
     if (!posts || !name) return [];
-    return posts.filter((p) => p.data && p.data.category === name);
+    return posts.filter((p) => p.data && p.data.category === name && isFirstPart(p));
   });
   eleventyConfig.addFilter("categoryCount", (posts, name) => {
     if (!posts || !name) return 0;
-    return posts.filter((p) => p.data && p.data.category === name).length;
+    return posts.filter((p) => p.data && p.data.category === name && isFirstPart(p)).length;
   });
 
   // --- Collections: bai da dang (khong nhap, khong hen gio) ---

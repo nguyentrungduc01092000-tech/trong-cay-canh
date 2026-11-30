@@ -6,7 +6,11 @@
    {{site_name}}, {{category}}, {{description}}, {{tagline}}). Mau mac dinh
    ("{{title}} | {{site_name}}" / "{{description}}") = hanh vi cu. -#}
 {% set _title_tpl = (settings.seo_title_template_de if (lang | default('de')) == 'de' else settings.seo_title_template_pl) or "{{title}} | {{site_name}}" -%}
-{% set _seo_title = seo_title or (_title_tpl | seoTemplate({ title: title, site_name: site_name, category: category }) if title else site_name) -%}
+{# Truyen nhieu phan (Ruler 12:32 30/11): tieu de hien thi/SEO them nhan
+   phan (partLabel = "Teil X/N" / "Część X/N", tinh o posts.11tydata.js).
+   Trang thuong (khong co partLabel) giu nguyen tieu de cu. -#}
+{% set _display_title = (title ~ " · " ~ partLabel) if partLabel else title -%}
+{% set _seo_title = seo_title or (_title_tpl | seoTemplate({ title: _display_title, site_name: site_name, category: category }) if title else site_name) -%}
 {% set _desc_tpl = (settings.seo_description_template_de if (lang | default('de')) == 'de' else settings.seo_description_template_pl) or "{{description}}" -%}
 {% set _seo_desc = seo_description or (_desc_tpl | seoTemplate({ description: description, title: title, site_name: site_name, tagline: tagline })) -%}
 <html lang="{{ lang | default('de') }}" data-goatcounter="{{ gc_domain }}">
@@ -25,7 +29,7 @@
    o day se doi og:title cua trang khong co seo_title thanh
    "Tieu de | Ten web" (lech voi live) — mau chi dung cho <title> va
    meta description, la 2 cho mau mac dinh cho ra dung hanh vi cu. -#}
-<meta property="og:title" content="{{ seo_title or title }}">
+<meta property="og:title" content="{{ seo_title or _display_title }}">
 <meta property="og:description" content="{{ _seo_desc or description }}">
 <meta property="og:url" content="{{ site_url }}{{ page.url }}">
 <meta property="og:image" content="{{ site_url }}/img/og/{{ slug }}.jpg">
@@ -39,7 +43,7 @@
 {% else %}
 <meta property="og:type" content="website">
 {# og:title giu logic cu nhu nhanh article o tren (ly do xem ghi chu o do). -#}
-<meta property="og:title" content="{{ seo_title or title or site_name }}">
+<meta property="og:title" content="{{ seo_title or _display_title or site_name }}">
 <meta property="og:description" content="{{ _seo_desc or description or tagline }}">
 <meta property="og:url" content="{{ site_url }}{{ page.url }}">
 <meta property="og:image" content="{{ site_url }}/img/og/default-{{ lang | default('de') }}.jpg">

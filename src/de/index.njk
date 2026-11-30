@@ -18,7 +18,7 @@ permalink: /de/
 <p id="search-empty" hidden>{{ search_no_results }}</p>
 
 <ul id="post-grid" class="grid">
-{% for post in collections.posts_de %}
+{% for post in collections.posts_de | firstParts %}
   <li class="card" data-slug="{{ post.data.slug }}" data-search="{{ post.data.title }} {{ post.data.description }} {{ post.data.category }} {{ (post.data.tags or []) | join(' ') }}">
     {% if post.data.cover %}
     <a href="{{ post.url }}" tabindex="-1" aria-hidden="true">{% image post.data.cover, post.data.title %}</a>

@@ -42,5 +42,13 @@ h1, h2, h3 { line-height: 1.3; }
 .stats { width: 100%; border-collapse: collapse; margin: 1rem 0; }
 .stats th, .stats td { border: 1px solid var(--border); padding: .6rem .8rem; text-align: left; }
 .stats th { background: #eef3f8; }
+/* Truyen nhieu phan (Ruler 12:32 30/11): nut phan truoc/tiep + danh sach phan. */
+.part-nav { display: flex; justify-content: space-between; gap: 1rem; margin: 2rem 0 1.5rem; flex-wrap: wrap; }
+.part-nav a { display: inline-block; padding: .6rem 1rem; border: 1px solid var(--primary); border-radius: 6px; background: var(--primary); color: #fff; text-decoration: none; }
+.part-nav a:hover { text-decoration: underline; }
+.part-nav .part-next { margin-left: auto; }
+.part-list { margin: 0 0 1.5rem; padding: 1rem 1.25rem; border: 1px solid var(--border); border-radius: 8px; background: var(--card); }
+.part-list h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.part-list ol { margin: 0; padding-left: 1.5rem; display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
 @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .post h1 { font-size: 1.5rem; } .logo { font-size: 1.3rem; } .grid { grid-template-columns: 1fr; } .section-title { font-size: 1.4rem; } .header-right { margin-left: 0; flex-basis: 100%; } .header-search { order: 3; flex-basis: 100%; } .header-search input { width: 100%; } }
