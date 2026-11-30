@@ -75,7 +75,15 @@ collections:
     slug: "{{slug}}"
     summary: "{{title}} — {{category}} · {{date}}"
     preview_path: "/de/{{slug}}/"
-    sortable_fields: [date, title]
+    sortable_fields: [date, title, author, category, draft, commit_date]
+    # (Dot 2, muc 4) Cot danh sach: Tac gia, Chuyen muc, Trang thai, Ngay sua
+    # (commit_date = ngay commit cuoi tren Git). Tim kiem co san trong CMS.
+    table_columns:
+      - _summary
+      - author
+      - category
+      - draft
+      - { field: commit_date, label: "Ngày sửa" }
     view_filters:
       - { label: "Liebe", field: category, pattern: "Liebe" }
       - { label: "Ehe und Beziehung", field: category, pattern: "Ehe und Beziehung" }
@@ -90,13 +98,25 @@ collections:
       - { name: body, label: "Nội dung truyện", widget: markdown, required: true, hint: "Chuẩn 900–1.200 từ, ngôi thứ nhất, kết trọn vẹn." }
       - { name: cover, label: "Ảnh bìa", widget: image, required: true }
       - { name: images, label: "Ảnh trong bài (1–2 ảnh)", widget: list, required: false, field: { name: image, label: "Ảnh", widget: image } }
+      # (Dot 2, muc 5) Chuyen muc lay tu collection Chuyen muc dung chung
+      # (src/_data/categories.json) thay vi ghi cung 4 lua chon o day — doi
+      # ten chuyen muc o collection thi gia tri o bai tu cap nhat theo.
       - name: category
         label: "Chuyên mục"
-        widget: select
+        widget: relation
         required: true
-        options: ["Liebe", "Ehe und Beziehung", "Familie und Herz", "Versöhnung"]
+        collection: categories
+        file: categories
+        value_field: "{{categories.*.de}}"
+        display_fields: ["{{categories.*.de}}"]
+        search_fields: ["{{categories.*.de}}"]
+        hint: "Chọn trong danh sách 4 chuyên mục (sửa tên/danh sách ở collection Chuyên mục)."
       - { name: tags, label: "Thẻ (tags)", widget: list, required: false, default: [], field: { name: tag, label: "Thẻ", widget: string } }
-      - { name: date, label: "Ngày đăng / hẹn giờ", widget: datetime, type: date, required: true, date_format: "YYYY-MM-DD", hint: "Đặt ngày trong tương lai = hẹn giờ; bài tự lên khi workflow rebuild định kỳ chạy." }
+      - { name: date, label: "Ngày đăng", widget: datetime, type: date, required: true, date_format: "YYYY-MM-DD", hint: "Ngày hiển thị trên bài (nên trùng ngày trong Hẹn giờ đăng nếu có hẹn giờ). Chỉ đặt ngày tương lai ở đây thì bài cũng hẹn theo ngày đó." }
+      # (Dot 2, muc 7) Hen gio dang theo GIO Viet Nam. De trong = dang theo
+      # Ngay dang o tren. Dat vd 2026-12-05 09:00 = bai chi len sau 09:00
+      # gio Viet Nam (tu len khi build dinh ky chay, moi gio).
+      - { name: publishAt, label: "Hẹn giờ đăng (giờ Việt Nam)", widget: datetime, type: datetime-local, required: false, date_format: "YYYY-MM-DD HH:mm", hint: "Vd 2026-12-05 09:00. Để trống = đăng theo Ngày đăng ở trên." }
       - { name: author, label: "Tác giả hiển thị", widget: string, required: false, default: "Redaktion" }
       - { name: seo_title, label: "SEO title", widget: string, required: false }
       - { name: seo_description, label: "SEO description", widget: text, required: false }
@@ -120,7 +140,15 @@ collections:
     slug: "{{slug}}"
     summary: "{{title}} — {{category}} · {{date}}"
     preview_path: "/pl/{{slug}}/"
-    sortable_fields: [date, title]
+    sortable_fields: [date, title, author, category, draft, commit_date]
+    # (Dot 2, muc 4) Kolumny listy: Autor, Kategoria, Status, Data modyfikacji
+    # (commit_date = data ostatniego commita w Git). Wyszukiwanie wbudowane.
+    table_columns:
+      - _summary
+      - author
+      - category
+      - draft
+      - { field: commit_date, label: "Data modyfikacji" }
     view_filters:
       - { label: "Miłość", field: category, pattern: "Miłość" }
       - { label: "Małżeństwo i związek", field: category, pattern: "Małżeństwo i związek" }
@@ -135,13 +163,24 @@ collections:
       - { name: body, label: "Treść opowieści", widget: markdown, required: true, hint: "900–1200 słów, pierwsza osoba, zakończenie pełne." }
       - { name: cover, label: "Obraz okładki", widget: image, required: true }
       - { name: images, label: "Zdjęcia w tekście (1–2)", widget: list, required: false, field: { name: image, label: "Zdjęcie", widget: image } }
+      # (Dot 2, muc 5) Kategoria z kolekcji Kategorie (src/_data/categories.json)
+      # zamiast listy na sztywno — zmiana nazwy w kolekcji aktualizuje wpisy.
       - name: category
         label: "Kategoria"
-        widget: select
+        widget: relation
         required: true
-        options: ["Miłość", "Małżeństwo i związek", "Rodzina", "Pojednanie"]
+        collection: categories
+        file: categories
+        value_field: "{{categories.*.pl}}"
+        display_fields: ["{{categories.*.pl}}"]
+        search_fields: ["{{categories.*.pl}}"]
+        hint: "Wybierz z listy 4 kategorii (nazwy edytuj w kolekcji Kategorie)."
       - { name: tags, label: "Tagi", widget: list, required: false, default: [], field: { name: tag, label: "Tag", widget: string } }
-      - { name: date, label: "Data publikacji / zaplanowana", widget: datetime, type: date, required: true, date_format: "YYYY-MM-DD", hint: "Data w przyszłości = zaplanowana; pojawi się po zaplanowanym rebuildzie." }
+      - { name: date, label: "Data publikacji", widget: datetime, type: date, required: true, date_format: "YYYY-MM-DD", hint: "Data wyświetlana we wpisie (powinna zgadzać się z datą w polu Planowana publikacja, jeśli jest ustawione)." }
+      # (Dot 2, muc 7) Planowana publikacja, CZAS WIETNAMSKI. Puste = publikacja
+      # wg daty powyżej. Np. 2026-12-05 09:00 = wpis pojawi się po 09:00 czasu
+      # wietnamskiego (sam po cyklicznym rebuildzie, co godzinę).
+      - { name: publishAt, label: "Planowana publikacja (czas wietnamski)", widget: datetime, type: datetime-local, required: false, date_format: "YYYY-MM-DD HH:mm", hint: "Np. 2026-12-05 09:00. Puste = publikacja wg daty powyżej." }
       - { name: author, label: "Autor", widget: string, required: false, default: "Redakcja" }
       - { name: seo_title, label: "SEO title", widget: string, required: false }
       - { name: seo_description, label: "SEO description", widget: text, required: false }
@@ -395,3 +434,11 @@ collections:
           - { name: footer_note_pl, label: "Câu tuyên bố hư cấu — chân trang (PL)", widget: text }
           - { name: default_author_de, label: "Tác giả mặc định (DE)", widget: string }
           - { name: default_author_pl, label: "Tác giả mặc định (PL)", widget: string }
+          # (Dot 2, muc 6) Mau SEO mac dinh — dung khi truyen khong co SEO
+          # title/description rieng. Cho giu: {{title}}, {{site_name}},
+          # {{category}} (mau title); {{description}}, {{title}},
+          # {{site_name}}, {{tagline}} (mau description).
+          - { name: seo_title_template_de, label: "Mẫu SEO title (DE)", widget: text, hint: "Vd {{title}} | {{site_name}}. Dùng khi truyện không có SEO title riêng." }
+          - { name: seo_title_template_pl, label: "Mẫu SEO title (PL)", widget: text, hint: "Np. {{title}} | {{site_name}}. Używane, gdy wpis nie ma własnego SEO title." }
+          - { name: seo_description_template_de, label: "Mẫu SEO description (DE)", widget: text, hint: "Vd {{description}}. Dùng khi truyện không có SEO description riêng." }
+          - { name: seo_description_template_pl, label: "Mẫu SEO description (PL)", widget: text, hint: "Np. {{description}}. Używane, gdy wpis nie ma własnego SEO description." }
