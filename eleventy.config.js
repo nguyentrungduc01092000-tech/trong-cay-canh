@@ -1,18 +1,15 @@
 // Eleventy config — demo web truyen hu cau DE/PL (GitHub Pages, tinh).
 const Image = require("@11ty/eleventy-img").default; // eleventy-img v7 la ESM: can .default khi require tu CommonJS
 const path = require("path");
+// Logic gio dang dung chung (Dot 2, muc 4/7): publishAt gio Viet Nam, hoac
+// date neu khong co publishAt; draft: true thi khong dang.
+const { isLive: pubIsLive, isScheduled: pubIsScheduled } = require("./scripts/publish-time");
 
 function isPublished(post) {
-  if (!post.data) return false;
-  if (post.data.draft === true) return false;
-  const d = post.date ? new Date(post.date) : null;
-  if (d && d > new Date()) return false; // bai hen gio: chi len khi rebuild sau ngay dang
-  return true;
+  return post && post.data ? pubIsLive(post.data) : false;
 }
 function isScheduled(post) {
-  if (!post.data || post.data.draft === true) return false;
-  const d = post.date ? new Date(post.date) : null;
-  return d && d > new Date();
+  return post && post.data ? pubIsScheduled(post.data) : false;
 }
 
 module.exports = function (eleventyConfig) {
@@ -41,8 +38,9 @@ module.exports = function (eleventyConfig) {
   // --- Static passthrough ---
   eleventyConfig.addPassthroughCopy({ "src/assets": "assets" });
   eleventyConfig.addPassthroughCopy({ "src/admin": "admin" });
-  // Anh goc trong src/media duoc giu nguyen tai /media/ (CMS upload vao day).
-  eleventyConfig.addPassthroughCopy({ "src/media": "media" });
+  // Anh goc trong src/media KHONG copy nguyen ban nua (Dot 2, muc 8):
+  // scripts/optimize-media.js resize canh dai nhat ve toi da 1600px + doi
+  // sang WebP roi moi ghi ra _site/media (chay trong `npm run build`).
   eleventyConfig.addPassthroughCopy("src/ads.txt");
 
   // --- Bo loc ngay ban dia: {{ date | dateLocalized('de-DE') }} ---
@@ -67,6 +65,19 @@ module.exports = function (eleventyConfig) {
       .replace("%Y", d.getFullYear())
       .replace("%m", pad(d.getMonth() + 1))
       .replace("%d", pad(d.getDate()));
+  });
+
+  // Bo loc mau SEO (Dot 2, muc 6): thay {{ten}} trong mau o Settings bang
+  // gia tri that; cho khong biet -> chuoi rong. Khong eval, chi thay chuoi.
+  // KHONG don dau phan cach thua: mau mac dinh "{{title}} | {{site_name}}"
+  // phai cho ra dung hanh vi cu, ke ca khi site_name rong (trang dashboard
+  // tren live co <title> "Dashboard | ") — don sach se lam lech voi live.
+  // og:title giu logic cu (seo_title hoac title tran), khong dung mau, vi
+  // mau se doi og:title cua trang khong co seo_title (xem base.njk).
+  eleventyConfig.addFilter("seoTemplate", (tpl, data) => {
+    if (!tpl) return "";
+    return String(tpl).replace(/\{\{\s*(\w+)\s*\}\}/g, (_, k) =>
+      data && data[k] != null ? String(data[k]) : "");
   });
 
   // --- Shortcode anh responsive: nhieu co + dinh dang hien dai, giu anh goc ---

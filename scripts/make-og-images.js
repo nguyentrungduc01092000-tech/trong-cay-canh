@@ -11,6 +11,9 @@ const fs = require("fs");
 const path = require("path");
 const yaml = require("js-yaml");
 const sharp = require("sharp");
+// Logic gio dang dung chung (Dot 2, muc 4/7): publishAt gio Viet Nam,
+// hoac date neu khong co publishAt; draft: true thi khong dang.
+const { isLive } = require("./publish-time");
 
 const SITE_DIR = path.join(__dirname, "..");
 const OUT_DIR = path.join(SITE_DIR, "_site", "img", "og");
@@ -23,10 +26,7 @@ const settings = JSON.parse(
 );
 
 function isPublished(data) {
-  if (!data || data.draft === true) return false;
-  const d = data.date ? new Date(data.date) : null;
-  if (d && d > new Date()) return false; // bai hen gio: chi len khi rebuild sau ngay dang
-  return true;
+  return isLive(data);
 }
 
 function resolveCover(raw) {

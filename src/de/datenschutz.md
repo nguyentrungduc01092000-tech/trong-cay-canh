@@ -40,31 +40,34 @@ Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO.
 
 ### 4. Cookies und lokale Speicherung
 
-Diese Website verwendet keine Cookies. Ihre Auswahl im Cookie-Banner
-(Einwilligung zur Statistik oder Ablehnung) wird lokal in Ihrem Browser
-(localStorage) gespeichert und nicht an den Server übertragen. Sie können
-diese Auswahl jederzeit über das Cookie-Banner ändern oder die
-gespeicherten Daten in den Einstellungen Ihres Browsers löschen.
+Diese Website verwendet keine Cookies. Es wird auch keine Auswahl zur
+Statistik in Ihrem Browser gespeichert (kein localStorage). Das
+Cookie-Banner wurde entfernt, weil für die Statistik keine Einwilligung
+mehr erforderlich ist (siehe Ziffer 5).
 
 ### 5. Statistik (GoatCounter)
 
-Erst nach Ihrer Einwilligung über das Cookie-Banner laden wir eine
+Beim Aufrufen einer Seite dieser Website laden wir eine
 datenschutzfreundliche, cookiefreie Statistik (GoatCounter). GoatCounter
-verwendet keine Cookies und erstellt keine personenbezogenen Profile.
-Ohne Ihre Einwilligung wird keine Statistik geladen.
+verwendet keine Cookies und erstellt keine personenbezogenen Profile. Es
+werden nur zusammengefasste, anonyme Zugriffszahlen erfasst (zum Beispiel
+aufgerufene Seiten und verwendete Browser), aus denen keine Rückschlüsse
+auf einzelne Personen möglich sind.
 
 Anbieter der Statistik: GoatCounter, sunbow.goatcounter.com.
 
-Rechtsgrundlage: Art. 6 Abs. 1 lit. a DSGVO (Einwilligung). Sie können
-Ihre Einwilligung jederzeit mit Wirkung für die Zukunft widerrufen,
-indem Sie Ihre Auswahl im Cookie-Banner ändern.
+Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an
+einer anonymen Auswertung der Nutzung dieser Website). Sie können der
+Verarbeitung jederzeit mit Wirkung für die Zukunft widersprechen
+(Art. 21 DSGVO), indem Sie uns eine E-Mail an
+nguyentrungduc01092000@gmail.com senden.
 
 ### 6. Externe Inhalte
 
 Die öffentlichen Seiten dieser Website laden keine Inhalte von
 Drittanbietern. Schrift, Stil, Skripte und Bilder werden von dieser
 Website selbst bereitgestellt. Die einzige Ausnahme ist die Statistik
-nach Ziffer 5, die erst nach Ihrer Einwilligung geladen wird.
+nach Ziffer 5, die beim Aufrufen einer Seite geladen wird.
 
 Der Verwaltungsbereich unter /admin/ richtet sich nur an den Betreiber
 der Website und ist nicht Teil des öffentlichen Angebots. Dort wird das
@@ -92,4 +95,4 @@ nguyentrungduc01092000@gmail.com
 Diese Datenschutzerklärung kann bei Änderungen der Website angepasst
 werden.
 
-Stand: 26. November 2026
+Stand: 30. November 2026

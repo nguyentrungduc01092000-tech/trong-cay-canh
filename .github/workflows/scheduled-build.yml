@@ -1,5 +1,8 @@
 # Rebuild dinh ky — de bai hen gio tu len ma khong can ai bam nut.
-# Chay 2 lan/ngay (06:00 va 18:00 UTC). Chi viet file, KHONG kich hoat o day.
+# (Dot 2, muc 7) Chay MOI GIO ("0 * * * *"): ca 2 repo deu PUBLIC nen
+# GitHub Actions khong gioi han phut (repo private moi co 2000 phut/thang);
+# bai hen gio se len trong vong toi da 1 gio sau gio hen. Chi viet file,
+# KHONG kich hoat o day.
 # Khac ban goc trong site/.github/workflows/scheduled-build.yml o 3 cho:
 # buoc "Copy CNAME" — moi lan deploy (ke ca dinh ky) deu phai co CNAME trong
 # artifact, neu khong GitHub Pages mat custom domain.
@@ -13,7 +16,7 @@ name: Scheduled build
 
 on:
   schedule:
-    - cron: "0 6,18 * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:

@@ -39,12 +39,6 @@ h1, h2, h3 { line-height: 1.3; }
 .inline-images img { width: 100%; height: auto; border-radius: 8px; margin-bottom: 1rem; }
 .site-footer { border-top: 1px solid var(--border); padding: 1.5rem 0 4rem; color: var(--muted); font-size: .92rem; }
 .fiction-note { font-style: italic; }
-.cookie-banner { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; border-top: 2px solid var(--primary); padding: 1rem; box-shadow: 0 -2px 12px rgba(0,0,0,.15); z-index: 50; }
-.cookie-banner p { max-width: 960px; margin: 0 auto .75rem; }
-.cookie-banner .cookie-more { font-size: .9rem; }
-.cookie-actions { max-width: 960px; margin: 0 auto; display: flex; gap: .75rem; }
-.cookie-actions button { padding: .6rem 1.2rem; font-size: 1rem; cursor: pointer; border-radius: 6px; border: 1px solid var(--primary); background: var(--primary); color: #fff; }
-.cookie-actions button:last-child { background: #fff; color: var(--primary); }
 .stats { width: 100%; border-collapse: collapse; margin: 1rem 0; }
 .stats th, .stats td { border: 1px solid var(--border); padding: .6rem .8rem; text-align: left; }
 .stats th { background: #eef3f8; }
