@@ -3,7 +3,7 @@ permalink: /de/search.json
 eleventyExcludeFromCollections: true
 ---
 [
-{%- for post in collections.posts_de | firstParts -%}
+{%- for post in collections.posts_de -%}
   {
     "title": {{ post.data.title | dump | safe }},
     "slug": {{ post.data.slug | dump | safe }},

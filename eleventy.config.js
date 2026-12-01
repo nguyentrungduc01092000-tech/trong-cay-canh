@@ -119,9 +119,10 @@ module.exports = function (eleventyConfig) {
   });
   // --- Truyen nhieu phan (Ruler 12:32 30/11): 1 truyen = N file .md (moi
   // file 1 phan, chung slug/series). Chi phan 1 dai dien cho truyen trong
-  // danh sach (trang chu, chuyen muc, search.json); phan 2..N chi co o URL
-  // rieng /<lang>/<slug>/part/<n>/ + sitemap. Bai khong co truong part la
-  // truyen 1 phan nhu cu.
+  // danh sach (trang chu, chuyen muc); phan 2..N chi co o URL
+  // rieng /<lang>/<slug>/part/<n>/ + sitemap. search.json LIET KE DU MOI
+  // PHAN (Ruler 01/12, N-HC-2): moi phan co URL rieng. Bai khong co truong
+  // part la truyen 1 phan nhu cu.
   function isFirstPart(p) {
     if (!p || !p.data) return true;
     const n = p.data.part;
