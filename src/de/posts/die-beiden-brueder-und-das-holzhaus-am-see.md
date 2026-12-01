@@ -66,5 +66,3 @@ Ich sah Stefan an, wie er das Brot schnitt und den Kaffee einschenkte, und dacht
 „Und ich bringe neue Angelruten mit“, sagte Stefan. „Vielleicht fangen wir diesmal wirklich etwas.“
 
 Ich fuhr los. Im Rückspiegel sah ich das Holzhaus kleiner werden, mit den grünen Fensterläden und der Veranda zum See. Es stand nicht mehr leer da. Es wartete nur noch bis zum nächsten Sommer. Und wir auch.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

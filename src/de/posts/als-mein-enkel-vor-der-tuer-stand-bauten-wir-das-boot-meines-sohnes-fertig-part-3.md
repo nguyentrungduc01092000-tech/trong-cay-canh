@@ -10,7 +10,7 @@ cover: src/media/covers/als-mein-enkel-vor-der-tuer-stand-bauten-wir-das-boot-me
 draft: false
 layout: layouts/post.njk
 permalink: /de/als-mein-enkel-vor-der-tuer-stand-bauten-wir-das-boot-meines-sohnes-fertig/part/3/
-description: Am dritten Samstag arbeiten sie am Kiel des Boots. Jonas fragt geradeheraus, worüber Karl und Martin sich wirklich gestritten haben — und Karl erzählt es zum ersten Mal.
+description: Am dritten Samstag arbeiten sie am Kiel des Boots. Jonas fragt geradeheraus, worüber Karl und Martin sich gestritten haben — und Karl erzählt es zum ersten Mal.
 tags: []
 author: Redaktion
 ---

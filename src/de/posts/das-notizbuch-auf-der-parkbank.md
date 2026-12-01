@@ -78,5 +78,3 @@ Ich nahm den Stift. Einen Moment lang dachte ich nach. Dann schrieb ich auf die 
 Er las es, nickte und lächelte. »Das stimmt«, sagte er. »Das stimmt genau.«
 
 Seitdem sitze ich manchmal nachmittags bei ihm auf der Bank. Nicht jeden Tag. Aber oft genug, dass das Notizbuch inzwischen zwei Handschriften hat. Sein Name ist Georg.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

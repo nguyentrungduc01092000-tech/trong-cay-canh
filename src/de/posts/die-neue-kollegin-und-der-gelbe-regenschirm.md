@@ -104,5 +104,3 @@ Später kam Lena herein, mit einem Becher Kaffee in der einen Hand und einer Pap
 „Deine Großmutter hat recht“, sagte ich.
 
 „Das sagt sie auch immer“, sagte Lena. Und dann stellte sie die Tüte auf den Tisch, und der Tag fing an — ein ganz normaler Dienstag, nur ein bisschen weniger grau als der Montag davor.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

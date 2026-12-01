@@ -40,5 +40,3 @@ Am Nachmittag fuhr ich nach Hause. Der kleine Baum stand in einem Topf auf dem B
 Im Frühjahr pflanzte ich den kleinen Baum in meinen Garten. Er ist noch klein, aber er lebt. Und wenn er einmal Früchte trägt, backe ich Omas Kuchen. Das Rezept hängt an meinem Kühlschrank, und das Foto steht daneben. Manchmal, wenn ich im Garten stehe, denke ich an den alten Baum. Er ist nicht mehr da. Aber ein Stück von ihm wächst bei mir weiter.
 
 Im ersten Sommer wuchs er schneller, als ich erwartet hatte. Ich gieße ihn jeden Abend, wenn es nicht regnet, und im Herbst habe ich die ersten kleinen Äpfel gesehen, noch grün und hart. Oma hat sie sich angesehen und gelacht. »Warte nur«, hat sie gesagt. »Geduld ist das halbe Backen.«
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

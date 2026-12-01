@@ -1517,5 +1517,3 @@ Ich nahm sie nicht. Ich fragte: „Wie viel?“
 Sie klappte den Deckel auf. Zwischen den Scheinen, gefaltet, lag ein Kühlschrankzettel in seiner Handschrift, mit dem steilen T und dem abgebrochenen Strich.
 
 Ich streckte die Hand aus.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

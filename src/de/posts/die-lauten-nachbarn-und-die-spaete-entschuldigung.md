@@ -76,5 +76,3 @@ Seitdem ist es freitags leise bei uns im Haus. Lukas übt bis acht Uhr, und dana
 Und manchmal, wenn ich das Glas auf meinem Regal sehe – es steht jetzt ganz hinten, da, wo es nicht mehr wandern kann –, denke ich an den Zettel und an den Kuchen und daran, wie schnell man bereit ist, eine Beschwerde zu schreiben, und wie langsam man ist, wenn es darum geht, einfach zu fragen, was los ist.
 
 Eine späte Entschuldigung ist immer noch eine Entschuldigung. Und manchmal öffnet sie eine Tür, die lauter war als jede Musik.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

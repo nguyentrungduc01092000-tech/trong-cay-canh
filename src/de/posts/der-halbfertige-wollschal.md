@@ -82,5 +82,3 @@ Sie lachte. Dann zog sie den Schal fester um meinen Hals – nicht um ihren, um 
 Seitdem trage ich den Schal jeden Winter. Er ist nicht perfekt. Eine Reihe ist ein bisschen breiter, eine andere ein bisschen enger. Aber wenn ich ihn um den Hals lege, denke ich an die Küche von Frau Hoffmann, an den Tee und die Kekse, an die vier Frauen, die gelacht haben, als meine erste Reihe aussah wie ein Fischernetz – und an meine Großmutter, die immer gesagt hat: Der Schal wird fertig.
 
 Sie hatte recht. Er ist fertig. Nur die Hände haben sich geändert.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

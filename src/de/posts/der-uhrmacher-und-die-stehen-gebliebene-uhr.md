@@ -64,5 +64,3 @@ Ich bezahlte und bedankte mich. Herr Roth begleitete mich zur Tür.
 Zu Hause hängte ich die Uhr wieder an ihren Platz über dem Küchentisch. Sie tickt jetzt jeden Tag. Und jeden Sonntagmorgen ziehe ich sie auf, genau wie meine Großmutter es getan hat. Erst den Wasserkocher anstellen, dann die Uhr aufziehen, dann das Frühstück machen.
 
 Manchmal, wenn ich in der Seitenstraße vorbeigehe, winke ich Herrn Roth durch das Schaufenster zu. Er winkt zurück. Und die Uhren in seinem Laden ticken weiter, eine nach der anderen, als würden sie sich gegenseitig die Zeit erzählen.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

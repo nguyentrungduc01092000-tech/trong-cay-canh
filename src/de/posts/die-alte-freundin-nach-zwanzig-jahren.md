@@ -38,5 +38,3 @@ Als wir aufstanden, war es schon fast Mittag. Der Markt wurde leerer, und die So
 Zu Hause stellte ich die Blumen in eine Vase auf den Tisch. Dann schrieb ich Miriams Nummer in mein Telefon und legte das Foto, das sie mir gegeben hatte, daneben. Zwei Mädchen vor dem Schultor, Arm in Arm. Zwanzig Jahre sind eine lange Zeit. Aber ein Lachen vergisst man nicht. Und eine Freundschaft auch nicht.
 
 Am Abend rief ich sie an, nur kurz, um zu sagen, dass die Blumen schön sind und dass ich mich freue. Sie lachte am Telefon, genau wie auf dem Markt. »Bis Samstag«, sagte sie. »Bis Samstag«, sagte ich. Dann legte ich das Telefon weg und sah noch einmal das Foto an. Zwei Mädchen, sechzehn Jahre alt. Und daneben die Blumen, gelb und rosa, frisch aus dem Markt.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

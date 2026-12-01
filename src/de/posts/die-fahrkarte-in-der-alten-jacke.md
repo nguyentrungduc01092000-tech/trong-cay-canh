@@ -64,5 +64,3 @@ Im Zug schrieben wir uns unsere Nummern auf – auf Papier, nicht nur ins Handy.
 „Versprochen“, sagte ich.
 
 Seitdem liegt die alte Fahrkarte in einem Rahmen an meiner Wand, gleich neben der Tür. Und daneben hängt ein Foto von dem Tag am See: zwei Frauen mit roten Schals, lachend, vor einem Bahnhofsschild, das niemand lesen kann. Jedes Mal, wenn ich daran vorbeigehe, denke ich: Manche Reisen brauchen eben zwanzig Jahre. Aber sie finden trotzdem statt.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

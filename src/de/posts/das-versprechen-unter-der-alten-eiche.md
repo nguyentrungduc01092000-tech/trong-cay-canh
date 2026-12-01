@@ -70,5 +70,3 @@ Als wir schließlich aufstanden, sagte Theo: „Nächstes Jahr wieder? Derselbe 
 Wir schüttelten uns die Hand, so wie wir es als Kinder immer getan hatten, mit einem besonderen Griff, den wir uns damals ausgedacht hatten. Er funktionierte immer noch.
 
 Als ich nach Hause fuhr, war der Kaffee längst kalt, aber das war egal. Auf dem Beifahrersitz lag das Foto, und auf der Rückbank lag eine Tüte mit zwei leeren Bechern. Nächstes Jahr bringe ich den Kaffee mit. Das habe ich Theo versprochen – unter der alten Eiche, wie vor dreißig Jahren.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

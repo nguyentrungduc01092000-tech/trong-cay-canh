@@ -218,5 +218,3 @@ Dann stellte ich die Musik lauter und tanzte weiter.
 Drei Schritte nach links, drei Schritte nach rechts, einmal herum.
 
 Ich tanzte nicht mehr allein.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

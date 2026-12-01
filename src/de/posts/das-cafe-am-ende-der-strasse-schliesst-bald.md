@@ -96,5 +96,3 @@ Im Frühjahr war ich einer der Ersten, die wieder da waren. Derselbe Tisch am Fe
 „Genau richtig“, sagte sie und stellte ihm ein Stück Kuchen hin. „Iss. Und sei still.“
 
 Er aß. Und er war still. Und draußen, vor dem Café, ging das Leben der Straße weiter – wie immer, nur ein bisschen wärmer als früher.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

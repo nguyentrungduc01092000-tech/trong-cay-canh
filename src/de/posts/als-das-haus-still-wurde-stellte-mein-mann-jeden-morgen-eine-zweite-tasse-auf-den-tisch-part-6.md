@@ -218,5 +218,3 @@ Wir tranken unseren Tee, und draußen wurde es langsam dunkel.
 Es war ein ganz normaler Sonntag.
 
 Und genau das war das Schöne daran.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

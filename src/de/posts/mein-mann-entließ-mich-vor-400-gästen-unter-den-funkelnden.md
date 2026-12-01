@@ -121,5 +121,3 @@ Margaret nickte. Nur einmal. Als hätte sie auf genau diesen Abend gewartet.
 Camden sagte nichts. Sloane sah auf ihr Glas hinunter. Ihre Hand lag flach daneben. Vierhundert Menschen sahen zu, wie mein Mann keinen Toast probte.
 
 „Ich bleibe bis zum Ende des Abends“, sagte ich. „Morgen entscheiden wir, wer hier was zu sagen hat.“
-
-Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.

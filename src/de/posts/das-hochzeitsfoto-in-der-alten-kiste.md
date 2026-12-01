@@ -72,5 +72,3 @@ Sie aß ein Stück Kuchen und sah aus dem Fenster in den Garten, wo Oma früher 
 Am nächsten Tag kaufte ich einen einfachen Holzrahmen. Ich stellte das Foto in den Flur, neben die Haustür, dorthin, wo früher Omas Hut gehangen hatte.
 
 Seitdem hängt es dort. Jeden Morgen, wenn ich das Haus verlasse, lächeln mir zwei junge Leute entgegen, die ich nie jung gekannt habe. Und jeden Abend, wenn ich heimkomme, sind sie noch da. Oma und Opa. Am zwölften Mai neunzehnhundertzweiundsechzig. Ein Foto, das über sechzig Jahre lang in einer Kiste gewartet hat – bis jemand die Kiste endlich aufmacht.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

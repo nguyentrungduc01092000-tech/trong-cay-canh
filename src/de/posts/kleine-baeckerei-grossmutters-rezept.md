@@ -50,5 +50,3 @@ Am Abend schrieb sie die Karte neu. Dieselbe Karte, dieselbe Handschrift, nur di
 Am nächsten Samstag roch die Backstube schon um sieben nach frischem Zopf. Um acht stand Herr Brandt vor der Tür. Er nahm seinen Zopf, er brach ein Stück ab und probierte, noch auf der Schwelle. Er kaute langsam. Dann nickte er. „Jetzt", sagte er. „Jetzt schmeckt er wieder nach früher." Er kaufte den zweiten Zopf dazu und ging mit einem Lächeln, das ich seit Wochen nicht gesehen hatte.
 
 Bis neun Uhr war alles verkauft. Ich schrieb an die Tür: „Ausverkauft — morgen wieder." Dann stellte ich die alte Karte in einen kleinen Rahmen und hängte sie neben den Ofen. Die neue Karte liegt seitdem auf dem Arbeitstisch, wo ich sie sehen kann. Manchmal, wenn ich den Zopf mit Milch bestreiche, denke ich an den Satz darunter. Und ich denke daran, dass Großmutter recht hatte: Fragen ist keine Enttäuschung. Es ist der Anfang von allem, was man gut machen will.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

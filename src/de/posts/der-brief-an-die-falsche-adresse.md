@@ -100,5 +100,3 @@ Hanna schreibt jeden Monat. Ihre Briefe kommen immer noch an meine Adresse, und 
 „Wieder einer“, sage ich. „Und diesmal weiß ich genau, wohin er gehört.“
 
 Ein Brief an die falsche Adresse kann vieles sein: ein Fehler, ein Zufall, ein Stück Papier, das man fast wegwirft. Oder der Anfang von etwas, das längst verloren schien – und dann doch noch ankommt.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

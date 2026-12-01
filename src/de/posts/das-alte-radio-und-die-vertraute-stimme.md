@@ -70,5 +70,3 @@ Ich stellte das Radio auf das Regal im Wohnzimmer. Es stand gut da, zwischen den
 Meine Mutter kam ins Wohnzimmer, setzte sich auf das Sofa und hörte zu. Sie sagte nichts. Sie musste nichts sagen.
 
 Seitdem steht das Radio auf dem Regal. Manchmal mache ich es an, wenn ich abends nach Hause komme. Manchmal lasse ich es aus und sehe es nur an. Es erinnert mich an meinen Großvater, an die Nachrichten um acht Uhr und an eine Stimme, die ich fast vergessen hatte – und die jetzt, auf einer alten Kassette, wieder da ist.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

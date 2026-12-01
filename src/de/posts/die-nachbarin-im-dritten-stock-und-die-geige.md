@@ -76,5 +76,3 @@ Ich fahre immer noch den Nachtbus. Ich schlafe immer noch tagsüber. Und über m
 Manchmal, wenn ich nachts durch die leeren Straßen fahre, summe ich das Abendlied leise vor mich hin. Die Fahrgäste merken es nicht. Aber ich merke es – und ich lächle.
 
 Aber jetzt weiß ich, was sie spielt. Und ich freue mich darauf, es am Sonntag wieder zu hören.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

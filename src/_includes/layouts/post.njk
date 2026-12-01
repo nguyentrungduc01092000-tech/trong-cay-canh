@@ -49,6 +49,7 @@ layout: layouts/base.njk
     </ol>
   </nav>
   {%- endif %}
+  <p class="fiction-note">{{ settings.footer_note_de if lang == 'de' else settings.footer_note_pl }}</p>
   <footer class="post-footer">
     <p><a href="/{{ lang }}/">← {{ home_title }}</a></p>
   </footer>

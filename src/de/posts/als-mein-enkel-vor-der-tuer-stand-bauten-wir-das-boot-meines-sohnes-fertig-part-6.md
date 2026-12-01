@@ -246,5 +246,3 @@ Die Sonne schien darauf, und der Name leuchtete.
 Und ich wusste: Es war fertig.
 
 Endlich war es fertig.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

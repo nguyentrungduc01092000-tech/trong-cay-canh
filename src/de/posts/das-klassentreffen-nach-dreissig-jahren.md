@@ -82,5 +82,3 @@ Später, als die meisten schon gegangen waren, standen Anna und ich noch vor der
 Wir tauschten Nummern aus. Dann ging ich zu meinem Auto und fuhr nach Hause. Auf dem Weg dachte ich an das Foto, an das Lied und an die Frau am Fenster, die sich an alles erinnerte – sogar daran, dass ich immer den Stift fallen ließ.
 
 Dreißig Jahre sind eine lange Zeit. Lang genug, um fast niemanden wiederzuerkennen. Und kurz genug, dass ein Lied, das man einmal zusammen gesungen hat, immer noch in einem steckt – und nur darauf wartet, dass jemand die erste Zeile singt.
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*

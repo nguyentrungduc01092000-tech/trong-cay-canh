@@ -104,5 +104,3 @@ Zu Hause stellten wir das rote Fahrrad nicht mehr in den Keller. Wir stellten es
 Seitdem steht das rote Fahrrad wieder vor der Tür. Die Reifen sind voll, die Kette ist geölt, und die Glocke klingt hell und klar. Und jeden Sonntagmorgen um acht frage ich Lena: „Fahren wir?“
 
 Und sie sagt immer: „Ja. Aber ich klingele zuerst.“
-
-*Alle Geschichten auf dieser Website sind frei erfunden. Personen, Orte und Ereignisse sind Produkte der Fantasie, und jede Ähnlichkeit mit lebenden oder verstorbenen Personen ist rein zufällig.*
