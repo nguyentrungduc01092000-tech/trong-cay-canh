@@ -67,10 +67,12 @@ jobs:
       # va truot "khong co _site" (run 45921989405 ngay 27/11).
       # Phuong an A: gate lay --domain tu CNAME de kiem ban theo domain
       # (sunbow 20 DE / 0 PL, plasma 0 DE / 19 PL); so truyen mac dinh theo domain.
+      # Quy tac Ruler 03/12/2026 (1 repo 1 ngon ngu): them --single-lang de
+      # gate bat buoc ngon ngu kia VANG HOAN TOAN khoi repo (khong co .md nguon).
       - name: Pre-push gate (per-domain)
         run: |
           DOMAIN=$(cat CNAME | tr -d '[:space:]')
-          python3 scripts/pre-push-check-truyen.py --no-build --site-dir . --domain "$DOMAIN"
+          python3 scripts/pre-push-check-truyen.py --no-build --site-dir . --domain "$DOMAIN" --single-lang
       # Kiem chung sitemap/robots theo domain (Ruler 08:50 27/11, Phuong an A
       # 15:52 27/11): build da loc theo ngon ngu (SITE_LANG) nen sitemap/robots
       # sinh ra da theo domain; buoc nay chi kiem chung (va loc neu con sot

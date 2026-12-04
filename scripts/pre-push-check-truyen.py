@@ -257,6 +257,11 @@ def main():
     ap.add_argument("--expect", type=int, default=None)  # chi de doi chieu, khong bat buoc
     ap.add_argument("--expect-de", type=int, default=None)
     ap.add_argument("--expect-pl", type=int, default=None)
+    ap.add_argument("--single-lang", action="store_true",
+                    help="repo chi chua 1 ngon ngu (quy tac Ruler 03/12/2026): "
+                         "ngon ngu khong build phai VANG HOAN TOAN khoi cay "
+                         "(khong co file .md nguon); khong co co nay thi cay "
+                         "chung ca 2 ngon ngu, .md nguon cua ngon ngu kia phai con")
     ap.add_argument("--no-build", action="store_true")
     ap.add_argument("--domain", default=None)
     a = ap.parse_args()
@@ -476,9 +481,21 @@ def main():
         src_n = len(list((src / lang / "posts").glob("*.md"))) if (src / lang / "posts").exists() else 0
         missing_build = sorted(live_slugs[lang] - set(built[lang]))
         if LANG and lang != LANG:
-            # (Phuong an A) Ngon ngu kia KHONG build: phai co 0 truyen da build
-            # nhung file .md nguon van phai con (chung minh khong xoa khoi repo).
-            if len(built[lang]) != 0 or len(built_parts[lang]) != 0 or src_n == 0:
+            # (Quy tac Ruler 03/12/2026: 1 repo 1 ngon ngu) --single-lang:
+            # repo chi chua ngon ngu build; .md nguon cua ngon ngu kia PHAI
+            # VANG (src_n==0) — day la cach bat day sot file ngon ngu kia.
+            # Khong co --single-lang (cay chung ca 2 ngon ngu, Phuong an A cu):
+            # .md nguon cua ngon ngu kia van phai con (chung minh khong xoa
+            # khoi repo). Ca 2 truong hop deu yeu cau 0 truyen da build.
+            if a.single_lang:
+                if len(built[lang]) != 0 or len(built_parts[lang]) != 0 or src_n != 0:
+                    fail(f"{lang}: ban {LANG} --single-lang: khong duoc build truyen {lang} "
+                         f"(da build {len(built[lang])} truyen / {len(built_parts[lang])} trang phan); "
+                         f".md nguon {src_n} (phai = 0 — repo 1 ngon ngu khong giu file {lang})")
+                else:
+                    print(f"1. So truyen {lang}: DAT (khong build, khong co .md nguon — "
+                          f"dung quy tac 1 repo 1 ngon ngu)")
+            elif len(built[lang]) != 0 or len(built_parts[lang]) != 0 or src_n == 0:
                 fail(f"{lang}: ban {LANG} khong duoc build truyen {lang} "
                      f"(da build {len(built[lang])} truyen / {len(built_parts[lang])} trang phan); "
                      f".md nguon {src_n} (phai > 0 — file nguon phai giu trong repo)")
